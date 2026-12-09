@@ -1,0 +1,46 @@
+ULTRON AI | DESKTOP EDITION
+PRODUCT PRIVACY AND DATA HANDLING NOTICE
+Revision 1.0 | 9 December 2026 | Proposed notice for seller review
+
+This notice describes the recovered desktop build; it does not replace the
+privacy notices of Whop, Google, browser vendors, speech providers or any other
+service. No new tracking or data collection has been added in this legal update.
+
+LOCAL DATA. The dedicated Chrome/Edge profile stores API keys, voice endpoint
+and credentials, preferences and saved notes in browser local storage. These
+values are not encrypted by ULTRON itself. Chat history is held in the running
+page and recent exchanges are included in subsequent Gemini requests. File
+attachments are limited to text and are included in the next submitted message.
+Avoid sensitive files, shared devices and exporting the browser profile.
+
+CLOUD PROCESSING. Gemini receives submitted prompts, recent chat context and
+attached text when applicable, and may use Google Search grounding. Browser
+speech recognition may process microphone audio remotely according to the
+browser/provider. VoiceStudio speech requests send text and selected voice
+settings to the configured endpoint; use a trusted endpoint. Optional Kokoro
+synthesis runs locally after installation. Third-party terms and retention
+policies apply, and API fees may apply. The complete assistant is not offline.
+
+CAMERA. Gesture tracking uses camera frames in the browser while gestures are
+enabled. The hand tracking runtime and model are downloaded from external
+sources. The application does not intentionally upload camera frames for gesture
+recognition. Disable gestures to stop capture. Browser permissions are separate.
+
+NETWORK AND DESKTOP CONTROL. The launcher runs a loopback HTTP server at
+127.0.0.1:3917. It restricts desktop actions using a per-launch token and origin
+checks. The app retrieves code, fonts and models from third-party sources.
+Desktop commands can open or close supported applications, type text, change
+media controls and open links. Local-only does not mean risk-free; only use the
+software on trusted systems and review confirmation dialogs.
+
+CHOICES AND DELETION. Turn off wake listening and gestures; deny or revoke
+microphone and camera permissions in browser/Windows settings. Clear saved
+notes using the supplied command. To remove the saved local profile and keys,
+close ULTRON and delete its dedicated DesktopProfile directory under
+%LOCALAPPDATA%\ULTRON (this removes saved settings and notes); revoke keys
+with the relevant provider as needed. Provider-held data must be managed with
+the provider. Purchases and support messages are managed through Whop.
+
+CONTACT. Use the Seller's actual Whop support channel for privacy requests.
+The Seller must verify this notice, publish accurate business/contact details
+and comply with applicable privacy and consumer requirements before release.

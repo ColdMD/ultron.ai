@@ -1,0 +1,34 @@
+ULTRON AI | DESKTOP EDITION
+COPYRIGHT, ATTRIBUTION AND INTELLECTUAL PROPERTY NOTICE
+9 December 2026
+
+Custom adaptation and original contributions: KS Muhammad Abdullah.
+Copyright (c) 2026 KS Muhammad Abdullah, only in contributions he owns.
+All rights reserved in those contributions. No claim to the entire codebase.
+
+Original ULTRON Orb UI: Sagar Tamang, MIT license.
+Additional character-name data: Matt DesLauriers, MIT license.
+These notices and permission texts are preserved. Other dependencies and models
+are identified in THIRD_PARTY_NOTICES.txt. No attribution is replaced by the
+custom developer credit.
+
+PATENT / REGISTRATION STATUS
+No patent application, patent grant, trademark registration or copyright
+registration has been verified. The package includes no patent number or
+registered mark symbol. A license notice is not a registration certificate.
+
+COMMERCIAL RIGHTS
+No rights in Marvel/Disney characters, character names, actor performances,
+movie dialogue, sound recordings or likenesses are represented or granted.
+A software license or disclaimer does not clear those rights. Do not distribute
+commercially until relevant rights and original branding are cleared or replaced.
+If any FatihMakes JARVIS code or assets are found, verify the precise version's
+license and obtain commercial permission where necessary. Mark-LVII's public
+CC BY-NC 4.0 terms do not themselves authorize commercial use. No such code
+provenance has been established from this package inspection alone.
+
+REFERENCES (reviewed 9 December 2026)
+https://github.com/FatihMakes/Mark-LVII/blob/main/LICENSE
+https://ipindia.gov.in/page-content/faqs-1
+https://whop.com/tos/
+https://whop.com/prohibited-products-and-services/

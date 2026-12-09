@@ -1,0 +1,139 @@
+ULTRON AI | DESKTOP EDITION
+PROPRIETARY SOFTWARE LICENSE AND END-USER LICENSE AGREEMENT (EULA)
+Revision 1.0 | 9 December 2026 | Proposed Whop distribution terms
+Copyright (c) 2026 KS Muhammad Abdullah, to the extent of his owned original contributions.
+All rights reserved in those contributions only.
+
+OWNER REVIEW: These proposed terms require seller approval and third-party rights
+clearance before paid distribution. They are not evidence of registration,
+exclusive ownership, patent protection or marketplace approval.
+
+1. PARTIES AND SCOPE
+The licensor is KS Muhammad Abdullah ("Seller"). The licensee is the lawful
+recipient or purchaser ("you"). The Product is the delivered ULTRON AI Desktop
+Edition package. "Proprietary Contributions" means only original material for
+which the Seller actually holds the necessary licensing rights. Third-party
+material is excluded and governed by its own terms. If any conflict arises,
+third-party license rights remain unaffected as to that material. See the
+THIRD_PARTY_NOTICES.txt file for attribution and additional terms.
+
+2. LICENSE GRANT
+Subject to lawful acquisition and these terms, the Seller grants you a limited,
+non-exclusive license to install, run and make reasonable backup copies of the
+Proprietary Contributions for your own personal or internal business use. You
+may use them on devices you own or control for your own use. This is a license,
+not a transfer of ownership. The license lasts for the term clearly stated in
+the purchase offer; if no term is stated, the delivered version is licensed
+indefinitely subject to these terms. A subscription does not imply ownership.
+
+3. RESTRICTIONS AND RESERVED RIGHTS
+Except as expressly permitted by applicable law, written permission or a
+separate applicable license, you may not resell, redistribute, sublicense,
+publicly republish, or operate a competing redistribution service using the
+Proprietary Contributions; nor remove their applicable copyright notices or
+misrepresent their authorship. You may modify them privately for permitted use.
+Nothing restricts any rights granted under a third-party license, including
+MIT rights to modify and commercially redistribute MIT-licensed material, or
+mandatory rights to interoperability, security research or reverse engineering.
+No rights in any third-party mark, character, recording or voice are granted.
+
+4. SERVICES, REQUIREMENTS AND COSTS
+The software uses separate optional services, APIs, models, browsers and
+hardware. You must provide your own valid credentials, permissions and lawful
+voice profiles. Third-party fees, terms, limits and availability apply. The
+purchase does not include Gemini credits, a VoiceStudio subscription, licensed
+character voice recordings, or a guarantee of offline operation for cloud
+features. Optional model downloads are subject to their own license terms.
+
+5. PRIVACY AND ACCEPTABLE USE
+See PRIVACY_NOTICE.txt for data flows. Use the software only on systems you are
+permitted to control and with appropriate microphone, camera, file and data
+permissions. Do not use it for unlawful access, harassment, impersonation,
+infringement or unauthorized recording. Review generated results and desktop
+commands before relying on them. Do not submit secrets or sensitive information
+without appropriate safeguards and authority.
+
+6. PURCHASES, SUPPORT, UPDATES AND REFUNDS
+The Seller is responsible for product delivery and the offer made at checkout.
+Whop facilitates transactions; no Whop endorsement or ownership is implied.
+Support and future updates are included only as specified in the actual offer.
+Refunds and cancellation are governed by the disclosed offer, applicable Whop
+terms and mandatory consumer law. Nothing in these terms waives legal remedies.
+For product questions or rights requests, contact the Seller through the actual
+Whop product support channel; no unverified contact address is supplied.
+
+7. WARRANTY AND LIABILITY
+To the maximum extent permitted by law, the Proprietary Contributions are
+provided as available and without implied warranties. The Seller does not
+promise error-free output, universal device compatibility, uninterrupted
+availability, a particular frame rate, or fitness for high-risk tasks. Review
+AI responses and back up important data before using automation. To the extent
+lawfully permitted, neither party is liable for indirect or consequential losses
+arising from use. Nothing excludes liability or warranties that cannot lawfully
+be excluded, including applicable consumer rights.
+
+8. TERMINATION
+The Seller may terminate the proprietary license for a material violation that
+remains uncured after reasonable notice, where applicable law permits. Upon
+valid termination, stop using and remove the Proprietary Contributions, except
+for copies lawfully retained. Third-party license rights are unaffected. Rights
+and obligations that by nature survive termination continue to apply.
+
+9. INTELLECTUAL PROPERTY AND PATENT STATUS
+Copyright protection is distinct from patent and trademark registration. No
+patent application, grant or trademark registration has been verified or is
+claimed. ULTRON and JARVIS are associated with third-party fictional characters;
+no Marvel, Disney, actor, developer or platform endorsement is represented.
+The Seller cannot convey rights not owned or validly licensed by the Seller.
+
+10. APPLICABLE LAW AND SEVERABILITY
+Applicable law and mandatory consumer protections govern. No exclusive forum
+or arbitration condition is imposed by this draft. If a provision is found
+unenforceable, the remainder continues to apply to the extent permitted by law.
+
+END OF PROPOSED PROPRIETARY TERMS
+
+THIRD-PARTY MIT LICENSES (preserved verbatim from existing source)
+--------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Sagar Tamang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT License (MIT)
+Copyright (c) 2015 Matt DesLauriers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.

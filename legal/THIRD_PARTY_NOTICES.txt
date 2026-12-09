@@ -1,0 +1,82 @@
+ULTRON AI — THIRD-PARTY NOTICES / RIGHTS REVIEW
+The two MIT texts below are preserved from the supplied HTML; this is not
+a complete provenance or dependency audit.
+
+Sagar Tamang, ultron-by-sagar-builds (MIT)
+https://github.com/SAGAR-TAMANG/ultron-by-sagar-builds
+Matt DesLauriers, marvel-characters (MIT; code/data license does not grant
+rights to Marvel characters or trademarks)
+https://github.com/mattdesl/marvel-characters
+Three.js (MIT): https://github.com/mrdoob/three.js
+MediaPipe (Apache-2.0 project): https://github.com/google-ai-edge/mediapipe
+Check specific downloaded hand model terms separately.
+Google Gemini and Google Search grounding: separate API terms and charges.
+VoiceStudio: separate local install; verify actual software and voice profile
+license. No cloned movie voice or samples shipped.
+Optional Kokoro-ONNX (MIT): https://github.com/thewh1teagle/kokoro-onnx
+Kokoro-82M (Apache-2.0 upstream): https://huggingface.co/hexgrad/Kokoro-82M
+ONNX Runtime (MIT): https://github.com/microsoft/onnxruntime
+Optional speech engine may include other transitive licenses (including
+phonemization dependencies). The installer obtains them separately; review
+their installed metadata and model terms before any commercial release.
+No third-party neural model binaries or optional Python environment bundled.
+No claim of rights to any film voice, character, trademark, or actor likeness.
+
+MIT License
+
+Copyright (c) 2026 Sagar Tamang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The MIT License (MIT)
+Copyright (c) 2015 Matt DesLauriers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+ADDITIONAL DEPENDENCY INVENTORY (static source inspection, 9 December 2026)
+- Three.js 0.185.1 and addons: remote jsDelivr imports; MIT.
+- MediaPipe Tasks Vision 0.10.35: remote JS/WASM; hand_landmarker float16/1
+  model is downloaded separately. Verify model-specific terms.
+- Michroma font: requested from Google Fonts; verify applicable font license
+  and retain the required notice if bundling or redistributing it.
+- kokoro-onnx 0.6.1: optional pip install; downloads model-files-v1.1 assets
+  kokoro-v1.0.int8.onnx and voices-v1.0.bin. Verify the specific voice bank,
+  transitive dependencies and model redistribution/commercial usage terms.
+- Browser and Python runtime are prerequisites, not bundled.
+- FatihMakes Mark-LVII reference: CC BY-NC 4.0; not a commercial permission.
+  No FatihMakes license text or code provenance is established by this audit.
+  Obtain written commercial permission if any such material is used.
+  https://github.com/FatihMakes/Mark-LVII/blob/main/LICENSE
+This inventory is not a full software bill of materials or legal clearance.
